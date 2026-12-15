@@ -1,0 +1,2 @@
+# Aucune dépendance : server.py n'utilise que la bibliothèque standard de Python.
+# Ce fichier est là pour que Render reconnaisse un projet Python.
